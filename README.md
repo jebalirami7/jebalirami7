@@ -1,99 +1,136 @@
 <link rel="stylesheet" type="text/css" href="styles.css">
 
-# Mohamed Rami Jebali
+<h1 align="center">Mohamed Rami Jebali</h1>
 
-<p align="left">
-  <img
-    src="https://komarev.com/ghpvc/?username=jebalirami7&label=Profile%20views&color=0e75b6&style=flat"
-    alt="azizatallah00"
-  />
+<p align="center">
+  Software Engineering Student • Full-Stack Developer • Problem Solver
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jebalirami7&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
+
+---
 
 ## About Me
 
-I am Mohamed Rami Jebali, a dedicated software engineering student with a passion for crafting innovative solutions. Currently, I am enrolled in a software engineering program, where I am gaining a solid foundation in programming, software development, and problem-solving.
+I am a passionate Software Engineering student focused on building scalable, efficient, and user-friendly applications.
 
+I enjoy working across the full stack and continuously improving my skills in:
 
-## Skills
+- Full-Stack Web Development
+- Backend Architecture
+- Databases & System Design
+- Performance Optimization
 
-#### Programming Languages: 
-<div style="display: flex; align-items: center; justify-content: center;">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="50" height="50">
-</div>
+I am actively building real-world projects and aiming to contribute to impactful software solutions.
 
-#### Web Technologies:
-<div style="display: flex; align-items: center; justify-content: center;">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="Angular" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="ExpressJS" width="50" height="50">
-  <img src="https://nestjs.com/img/logo_text.svg" alt="NestJS" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" alt="GraphQL" width="50" height="50" style="margin-right: 20px;">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Postgres" width="50" height="50">
-</div>
+---
 
-#### Version Control:
-<div style="display: flex; align-items: center; justify-content: center;">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="50" height="50">
-</div>
+## Tech Stack
 
-#### Database Management:
-<div style="display: flex; align-items: center; justify-content: center;">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="Postgres" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDb" width="50" height="50">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="50" height="50">
-</div>
+### Languages
+<p align="center">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="50"/>
+</p>
 
+### Frontend
+<p align="center">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" width="50"/>
+</p>
+
+### Backend
+<p align="center">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="50"/>
+<img src="https://nestjs.com/img/logo-small.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" width="50"/>
+</p>
+
+### Databases
+<p align="center">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="50"/>
+</p>
+
+### Tools
+<p align="center">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="50"/>
+</p>
+
+---
+
+## GitHub Analytics
+
+<p align="center">
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jebalirami7&show_icons=true&theme=dark&bg_color=0A0A0A&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jebalirami7&layout=compact&langs_count=8&theme=dark&bg_color=0A0A0A"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jebalirami7&theme=dark&background=0A0A0A"/>
+</p>
+
+---
 
 ## Projects
 
-- **[Classic Donkey Kong:](https://github.com/jebalirami7/Classic-Donkey-Kong)** a 2D arcade game released in 1981 by Nintendo. Players control Mario, navigating through construction-themed levels to rescue his girlfriend from the giant ape, Donkey Kong. The game involves climbing, jumping, and avoiding obstacles to reach the top and save Peach.
-- **[Mesa Verde Bank:](https://github.com/jebalirami7/mesa-verde-bank)** The Bank Customer Complaint Management System is a streamlined software platform for efficiently receiving, tracking, and resolving customer complaints within a banking institution, ensuring timely responses and improved customer satisfaction.
-- **[CPC Platform:](https://github.com/YassineBenAbdelaziz/CPC-Platform)** a web project dedicated to fostering a collaborative community passionate about problem-solving.
+### Classic Donkey Kong
+2D arcade game inspired by the original Nintendo classic.
 
-<!---
-## Experience
+Technologies:
+- Java
+- Game Logic
+- OOP
 
-- **Internship, XYZ Company:** Brief description of your internship experience and key learnings.
---->
+https://github.com/jebalirami7/Classic-Donkey-Kong
 
-<!---
-## Goals
+---
 
-I am actively seeking part-time work opportunities to apply and enhance my skills in a real-world setting. Open to collaboration and always excited to take on new challenges.
---->
+### Mesa Verde Bank
+Customer complaint management system for banking institutions.
+
+Features:
+- Complaint tracking
+- Customer management
+- Backend system design
+
+https://github.com/jebalirami7/mesa-verde-bank
+
+---
+
+### CPC Platform
+Collaborative platform for competitive programmers.
+
+Features:
+- Community system
+- Web platform
+- Full-stack architecture
+
+https://github.com/YassineBenAbdelaziz/CPC-Platform
+
+---
 
 ## Contact
 
-<!---
-Feel free to reach out to me for collaboration, job opportunities, or discussions related to software engineering.
---->
+LinkedIn  
+https://www.linkedin.com/in/mohamed-rami-jebali-185089249/
 
-- LinkedIn: [Mohamed Rami Jeabli](https://www.linkedin.com/in/mohamed-rami-jebali-185089249/)
-- Email: mohamedrami.jebali@enicar.ucar.tn
+Email  
+mohamedrami.jebali@enicar.ucar.tn
 
-<!---
-## Open to Collaboration
+---
 
-I am open to contributing to open-source projects. If you have any interesting projects or collaborations, don't hesitate to get in touch.
+## Goals
 
-Looking forward to connecting with fellow developers and industry professionals!
---->
-
-
-
-<!---
-- 👋 Hi, I’m @jebalirami7
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-
-jebalirami7/jebalirami7 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- Become a highly skilled Full-Stack Engineer
+- Contribute to large-scale production systems
+- Build impactful software products
